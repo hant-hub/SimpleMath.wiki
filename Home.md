@@ -7,6 +7,7 @@ This is a header only linear algebra math library for C/C++. Currently this is u
 
 1. Download or clone the repository.
 2. Include the include folder in your project.
-3. Include the relevant header.
+3. Make sure to compile with the -fPIE flag
+4. Include the relevant header.
 
 And that is it! Everything should work.
